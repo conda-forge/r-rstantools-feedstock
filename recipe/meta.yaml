@@ -3,7 +3,7 @@
 
 package:
   name: r-rstantools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d8339de70d3b42c4fe77e53ba5a47a96abbffbcfe31619c608f67c44116b7d14
 
 build:
-  number: 0
+  number: 1
   #noarch: generic
   rpaths:
     - lib/R/lib/
